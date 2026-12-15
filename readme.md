@@ -78,7 +78,7 @@ Open source tools link to their code, either from the name or from *source*.
 
 ## Contributing
 
-Suggestions are welcome. Please read the [contribution guidelines](contributing.md) first.
+Suggestions are welcome, by pull request or by issue. The [contribution guidelines](contributing.md) say what belongs here and how to add it, step by step.
 
 ## Footnotes
 
